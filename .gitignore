@@ -1,0 +1,24 @@
+# Credenciais Google OAuth2 (NUNCA commitar!)
+credentials.json
+token.json
+
+# Arquivos de backup
+*.sql
+*.zip
+
+# Pasta de backups
+/backup/
+
+# Logs
+*.log
+
+# IDE e editores
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
